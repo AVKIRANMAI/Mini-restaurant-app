@@ -1,0 +1,116 @@
+/* ========== GLOBAL ========== */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f6f8;
+}
+
+/* ========== COMMON UTILITIES ========== */
+.center {
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.center input,
+.center select {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  cursor: pointer;
+  border: none;
+  background-color: #1976d2;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  padding: 10px;
+  background: #222;
+  color: white;
+}
+
+.navbar input {
+  padding: 6px;
+  width: 250px;
+}
+
+/* ========== ADMIN LAYOUT ========== */
+.layout {
+  display: flex;
+}
+
+/* Sidebar (Add Restaurant Form) */
+.sidebar {
+  width: 250px;
+  padding: 15px;
+  background: white;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar input,
+.sidebar select {
+  width: 100%;
+  padding: 7px;
+  margin-bottom: 10px;
+}
+
+/* ========== RESTAURANT CARDS ========== */
+.cards {
+  flex: 1;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.card h4 {
+  margin: 8px 0 4px;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+.navbar {
+  padding: 10px;
+  background: #222;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar input,
+.navbar select {
+  padding: 6px;
+}
+
